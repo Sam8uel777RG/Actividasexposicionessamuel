@@ -12,7 +12,7 @@ class Catalogo extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // Crea una instancia de mascota de ejemplo
-    Pet pet = Pet("Bruno", "Perro");
+    Pet pet = Pet("pepe", "gato de samuel");
     return Scaffold(
       appBar: AppBar(title: const Text("Catalogo")),
       body: Center(
@@ -21,7 +21,7 @@ class Catalogo extends StatelessWidget {
           children: [
             // Botón para ver los detalles de la mascota
             ElevatedButton(
-              child: const Text("Ver Mascota"),
+              child: const Text("Ver a pepe"),
               onPressed: () {
                 Navigator.push(
                   context,
@@ -37,7 +37,7 @@ class Catalogo extends StatelessWidget {
                 Navigator.pushNamed(
                   context,
                   '/profile',
-                  arguments: "Yorman", // Pasa el nombre como argumento
+                  arguments: "samuel y su gato", // Pasa el nombre como argumento
                 );
               },
             ),

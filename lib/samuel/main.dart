@@ -14,9 +14,9 @@ class MainApp extends StatefulWidget {
 class _MainAppState extends State<MainApp> {
 
   final List<String> items = [
-    "Linea 1",
-    "Linea 2",
-    "Linea 3",
+    "opción 1",
+    "opción 2",
+    "opción 3",
   ];
 
   @override
@@ -35,7 +35,7 @@ class _MainAppState extends State<MainApp> {
                   items.removeAt(index);
                 });
               },
-              background: Container(color: Colors.orangeAccent),
+              background: Container(color: const Color.fromARGB(255, 102, 193, 220)),
               child: ListTile(
                 title: Text(item),
                 onTap: () {
